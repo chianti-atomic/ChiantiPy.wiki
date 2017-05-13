@@ -1,3 +1,3 @@
 - [Home](https://github.com/chianti-atomic/ChiantiPy/wiki)
-  - [Suggested Project Workflow](https://github.com/chianti-atomic/ChiantiPy/wiki#suggested-project-workflow)
+  - [Suggested Project Flow](https://github.com/chianti-atomic/ChiantiPy/wiki#suggested-project-flow)
 - [Long-term Projects](https://github.com/chianti-atomic/ChiantiPy/wiki/Long-term-Projects)
