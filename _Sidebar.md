@@ -1,0 +1,2 @@
+- [Home](https://github.com/chianti-atomic/ChiantiPy/wiki)
+- [Long-term Projects](https://github.com/chianti-atomic/ChiantiPy/wiki/Long-term-Projects)
