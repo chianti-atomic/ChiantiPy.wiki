@@ -1,4 +1,4 @@
-This page will host a list of long-term projects for ChiantiPy. Project ideas should begin as issues and once they are fully-fleshed out and agreed upon, they are added to this list. Individual issues can then be created to address these projects and should be tagged with the name of the project. The project idea should include a link to the original issue (if applicable).
+This page will host a list of long-term projects for ChiantiPy. Project ideas should begin as issues and once they are fully-fleshed out and agreed upon, they are added to this list. Individual issues can then be created to address these projects and should be tagged with the name of the project. The project idea should include a link to the original issue (if applicable). If these projects become more formalized and the number of contributors grows, they can be converted to a [project board](https://help.github.com/articles/about-project-boards/).
 
 ## Project List
 ### Make ChiantiPy a SunPy-affiliated Package
