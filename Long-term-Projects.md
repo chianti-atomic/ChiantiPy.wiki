@@ -1,2 +1,1 @@
-# Long-term Projects
 This page will host a list of long-term projects for ChiantiPy. Project ideas should begin as issues and once they are fully-fleshed out and agreed upon, they are added to this list. Individual issues can then be created to address these projects and should be tagged with the name of the project.
