@@ -14,6 +14,6 @@ A tentative list of goals for SunPy affiliation is as follows:
 * Improve documentation to use standard docstring formatting
 * Add package to `conda`/`conda-forge`
 * Address any additional requirements as specified in the [SunPy SEP](https://github.com/sunpy/sunpy-SEP/blob/master/SEP-0004.md#requirements-for-affiliated-packages)
-* License and package the CHIANTI database
+* License and package the CHIANTI database. See [this issue](https://github.com/chianti-atomic/ChiantiPy/issues/76)
 
 In general, we should aim to use Astropy or SunPy functionality wherever possible to avoid code duplication. This will make the package easier to maintain and slim down the codebase so that we can focus on the science goals of ChiantiPy.
