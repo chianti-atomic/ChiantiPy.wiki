@@ -10,3 +10,4 @@ If the issue is related to the larger scope of the project and maintainers have 
 ## Brief `TODO` List
 A working list of possible improvements
 * Enable use of DEM files
+* Use Mao, Kastra, Badnell (2017) radiative recombination energy loss rates [http://adsabs.harvard.edu/abs/2017A%26A...599A..10M]
